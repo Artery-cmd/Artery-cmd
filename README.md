@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hey, I'm Artery 👋
 
-<!--
-**Artery-cmd/Artery-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | Game Development | Linux
 
-Here are some ideas to get you started:
+I enjoy building software, experimenting with new technologies and understanding how things work under the hood.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focused on software development, game development and exploring systems programming.
+
+### Tech Stack
+
+**Languages**
+
+C++ · C# · Python · TypeScript 
+
+**Technologies & Tools**
+
+React · Unity · Godot · Git · Linux
+
+### What I'm Working On
+
+- Developing personal software projects.
+- Exploring game development and interactive systems.
+- Improving my understanding of systems programming and cybersecurity.
+
+### Beyond the Code
+
+Interested in open-source software, Linux customisation, scripting, 3D modelling and game design.
