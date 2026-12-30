@@ -116,8 +116,6 @@ A dungeon-crawling game focused on exploration, gameplay mechanics and interacti
 
 <div align="center">
 
-### Thanks for stopping by!
-
 *building = learning.*
 
 </div>
