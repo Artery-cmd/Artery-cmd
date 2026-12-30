@@ -50,9 +50,9 @@ I'm a developer interested in building practical software, creating games, and e
 <tr>
 <td width="50%" valign="top">
 
-### Bank Statement Analyzer
+### Spendonality
 
-A tool for importing, analysing and visualising bank transactions.
+Assigns you a personality by analysing and visualising bank transactions.
 
 **Built with**
 
@@ -62,9 +62,45 @@ A tool for importing, analysing and visualising bank transactions.
 
 ![Status](https://img.shields.io/badge/Status-In_Progress-d97706?style=flat-square)
 
-[View Repository →](YOUR_BANK_ANALYZER_LINK)
+[View Repository →](https://github.com/Artery-cmd/Spendonality)
 
 </td>
+
+<td width="50%" valign="top">
+
+### Hook'd
+
+A fishing game focused on exploration, fishing mechanics and creating an engaging gameplay experience.
+
+**Built with**
+
+![CSharp](https://img.shields.io/badge/C%23-161b22?style=flat-square&logo=csharp&logoColor=239120)
+![Unity](https://img.shields.io/badge/Unity-161b22?style=flat-square&logo=unity&logoColor=white)
+
+![Status](https://img.shields.io/badge/Status-In_Progress-d97706?style=flat-square)
+
+[View Repository →](https://github.com/Artery-cmd/Hook-d)
+
+</td>
+
+<td width="50%" valign="top">
+
+### Browser-Detect
+
+A lightweight utility for detecting browser information and identifying the environment a website is running in.
+
+**Built with**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![HTML](https://img.shields.io/badge/HTML-161b22?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS](https://img.shields.io/badge/CSS-161b22?style=flat-square&logo=css3&logoColor=1572B6)
+
+![Status](https://img.shields.io/badge/Status-In_Progress-d97706?style=flat-square)
+
+[View Repository →](https://github.com/Artery-cmd/Browser-Detect)
+
+</td>
+
 <td width="50%" valign="top">
 
 ### DungeonCo
@@ -78,7 +114,7 @@ A dungeon-crawling game focused on exploration, gameplay mechanics and interacti
 
 ![Status](https://img.shields.io/badge/Status-In_Progress-d97706?style=flat-square)
 
-[View Repository →](YOUR_DUNGEONCO_LINK)
+[View Repository →](https://github.com/Artery-cmd/DungeonCo)
 
 </td>
 </tr>
