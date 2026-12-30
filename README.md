@@ -54,7 +54,7 @@ Analyses and visualises your bank transactions, then gives you a spending person
  
 ![React](https://img.shields.io/badge/React-059669?style=flat-square&logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-059669?style=flat-square&logo=typescript&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-059669?style=flat-square&logo=css&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-059669?style=flat-square&logo=css&logoColor=white) <br />
 ![Status](https://img.shields.io/badge/Status-In_Progress-30363d?style=flat-square)
  
 </p>
