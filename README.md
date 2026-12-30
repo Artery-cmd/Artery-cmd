@@ -8,10 +8,6 @@
 Building software, experimenting with technology, and figuring out how things work under the hood.
 
 <br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Artery-cmd)
-[![Profile Views](https://komarev.com/ghpvc/?username=Artery-cmd&color=8b5cf6&style=flat-square&label=Profile+Views)](https://github.com/Artery-cmd)
-
 </div>
 
 ---
