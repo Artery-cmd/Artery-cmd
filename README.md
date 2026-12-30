@@ -103,7 +103,7 @@ A 2d fishing game built around casual play and satisfying fishing mechanics.
 <td width="50%" valign="top">
  
 <h3 align="center">🔎 Browser-Detect</h3>
-<p align="center"><em>Know where your site is running.</em></p>
+<p align="center"><em>Detects currently used browser.</em></p>
  
 A lightweight utility that identifies the browser the user is currently using
  
