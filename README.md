@@ -56,7 +56,8 @@ Analyses and visualises your bank transactions, then gives you a spending person
 ![TypeScript](https://img.shields.io/badge/TypeScript-059669?style=flat-square&logo=typescript&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-059669?style=flat-square&logo=css&logoColor=white) <br />
 ![Status](https://img.shields.io/badge/Status-In_Progress-30363d?style=flat-square)
- 
+
+<br />
 </p>
 <p align="center"><a href="https://github.com/Artery-cmd/Spendonality"><b>View Repository →</b></a></p>
  
@@ -73,7 +74,8 @@ A top-down dungeon RPG with D&D-inspired turn-based combat and a node-based map,
 ![Unity](https://img.shields.io/badge/Unity-7c3aed?style=flat-square&logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-7c3aed?style=flat-square&logo=dotnet&logoColor=white) <br />
 ![Status](https://img.shields.io/badge/Status-In_Progress-30363d?style=flat-square)
- 
+
+<br />
 </p>
 <p align="center"><a href="https://github.com/Artery-cmd/DungeonCo"><b>View Repository →</b></a></p>
  
@@ -92,7 +94,8 @@ A 2d fishing game built around casual play and satisfying fishing mechanics.
 ![Unity](https://img.shields.io/badge/Unity-0284c7?style=flat-square&logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-0284c7?style=flat-square&logo=dotnet&logoColor=white) <br />
 ![Status](https://img.shields.io/badge/Status-In_Progress-30363d?style=flat-square)
- 
+
+<br />
 </p>
 <p align="center"><a href="https://github.com/Artery-cmd/Hook-d"><b>View Repository →</b></a></p>
  
@@ -110,7 +113,8 @@ A lightweight utility that identifies the browser the user is currently using
 ![HTML](https://img.shields.io/badge/HTML-b45309?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-b45309?style=flat-square&logo=css&logoColor=white) <br />
 ![Status](https://img.shields.io/badge/Status-In_Progress-30363d?style=flat-square)
- 
+
+<br />
 </p>
 <p align="center"><a href="https://github.com/Artery-cmd/Browser-Detect"><b>View Repository →</b></a></p>
  
