@@ -34,8 +34,7 @@ I'm a developer interested in building practical software, creating games, and e
 
 | Project | Description | Technologies |
 |:--|:--|:--|
-| [Bank Statement Analyzer](https://github.com/Artery-cmd/Spendonality) | Assigns you a personality based on bank transactions | React, TypeScript | 🟡 In Progress |
-| 
+| [Bank Statement Analyzer](https://github.com/Artery-cmd/Spendonality) | Assigns you a personality based on bank transactions | React, TypeScript | 🟡 In Progress | 
 | [DungeonCo](https://github.com/Artery-cmd/DungeonCo) | Dungeon-crawling game | Unity, C# | 🟡 In Progress |
 
 ## Currently Exploring
