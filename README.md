@@ -1,27 +1,53 @@
-# Hey, I'm Artery 👋
 
-### Software Developer | Game Development | Linux
+<div align="center">
 
-I enjoy building software, experimenting with new technologies and understanding how things work under the hood.
+# Artery
 
-Currently focused on software development, game development and exploring systems programming.
+### Software Developer · Game Developer · Linux Enthusiast
 
-### Tech Stack
+Building software, experimenting with technology, and figuring out how things work under the hood.
 
-**Languages**
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Artery-cmd)
 
-C++ · C# · Python · TypeScript 
+</div>
 
-**Technologies & Tools**
+---
 
-React · Unity · Godot · Git · Linux
+## About Me
 
-### What I'm Working On
+I'm a developer interested in building practical software, creating games, and exploring the lower-level side of computing.
 
-- Developing personal software projects.
-- Exploring game development and interactive systems.
-- Improving my understanding of systems programming and cybersecurity.
+- 💻 Interested in software and game development
+- 🐧 Linux enthusiast
+- 🔍 Exploring systems programming and cybersecurity
+- 🎮 Enjoy experimenting with game mechanics and interactive systems
 
-### Beyond the Code
+## Tech Stack
 
-Interested in open-source software, Linux customisation, scripting, 3D modelling and game design.
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=cpp,cs,python,ts,react,html,css,unity,godot,linux,git,vscode&theme=dark)](https://skillicons.dev)
+
+</div>
+
+## Featured Projects
+
+| Project | Description | Technologies |
+|:--|:--|:--|
+| Bank Statement Analyzer | Gives a profile by importing and analysing bank transactions | React, TypeScript |
+| DungeonCo | A dungeon-crawling game project | Unity, C# |
+
+## Currently Exploring
+
+- Systems programming
+- Cybersecurity
+- Game development
+- 3D modelling
+
+---
+
+<div align="center">
+
+*building = learning.*
+
+</div>
