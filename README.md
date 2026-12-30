@@ -85,7 +85,7 @@ A top-down dungeon RPG with D&D-inspired turn-based combat and a node-based map,
 <h3 align="center">🎣 Hook'd</h3>
 <p align="center"><em>Cast off and explore.</em></p>
  
-A fishing game built around exploration and satisfying fishing mechanics.
+A 2d fishing game built around casual play and satisfying fishing mechanics.
  
 <p align="center">
  
@@ -102,7 +102,7 @@ A fishing game built around exploration and satisfying fishing mechanics.
 <h3 align="center">🔎 Browser-Detect</h3>
 <p align="center"><em>Know where your site is running.</em></p>
  
-A lightweight utility that identifies the browser and environment a website is running in.
+A lightweight utility that identifies the browser the user is currently using
  
 <p align="center">
  
