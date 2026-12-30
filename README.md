@@ -71,7 +71,7 @@ A top-down dungeon RPG with D&D-inspired turn-based combat and a node-based map,
 <p align="center">
  
 ![Unity](https://img.shields.io/badge/Unity-7c3aed?style=flat-square&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-7c3aed?style=flat-square&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-7c3aed?style=flat-square&logo=dotnet&logoColor=white) <br />
 ![Status](https://img.shields.io/badge/Status-In_Progress-30363d?style=flat-square)
  
 </p>
@@ -90,7 +90,7 @@ A 2d fishing game built around casual play and satisfying fishing mechanics.
 <p align="center">
  
 ![Unity](https://img.shields.io/badge/Unity-0284c7?style=flat-square&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-0284c7?style=flat-square&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-0284c7?style=flat-square&logo=dotnet&logoColor=white) <br />
 ![Status](https://img.shields.io/badge/Status-In_Progress-30363d?style=flat-square)
  
 </p>
@@ -108,7 +108,7 @@ A lightweight utility that identifies the browser the user is currently using
  
 ![JavaScript](https://img.shields.io/badge/JavaScript-b45309?style=flat-square&logo=javascript&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-b45309?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-b45309?style=flat-square&logo=css&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-b45309?style=flat-square&logo=css&logoColor=white) <br />
 ![Status](https://img.shields.io/badge/Status-In_Progress-30363d?style=flat-square)
  
 </p>
